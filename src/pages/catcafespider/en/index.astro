@@ -1,0 +1,80 @@
+---
+import CatCafeSpiderLanding from '../../../components/CatCafeSpiderLanding.astro';
+import gameImage from '../../../assets/catcafespider/en/01-game.png';
+import newGameImage from '../../../assets/catcafespider/en/02-new-game.png';
+import themesImage from '../../../assets/catcafespider/en/03-themes.png';
+import statisticsImage from '../../../assets/catcafespider/en/04-statistics.png';
+---
+
+<CatCafeSpiderLanding
+  lang="en"
+  path="/catcafespider/en/"
+  seoTitle="Cat Cafe Spider | Spider Solitaire with Cafe Cats"
+  seoDescription="Cat Cafe Spider is Spider Solitaire with the classic rules. Play 1-, 2-, or 4-suit games with unlimited free hints and undo, a cat mascot, and collectible card themes."
+  hero={{
+    title: 'Cat Cafe Spider',
+    lead: 'Spider Solitaire with Cafe Cats',
+    paragraphs: [
+      'Play classic Spider Solitaire in a cozy cat cafe. A ginger cat holding cards watches every move with you.',
+      'Hints and undo are unlimited and free. The only ad is a single banner at the bottom, with no full-screen ads before a game.',
+      'From 1 suit to 4 suits, every game starts from a deal with a confirmed solution.',
+    ],
+    image: gameImage,
+    imageAlt: 'Cat Cafe Spider game screen with ten card columns and a ginger cat holding cards',
+  }}
+  gallery={{
+    title: 'App screenshots',
+    items: [
+      {
+        image: newGameImage,
+        alt: 'Choosing a difficulty for a new game',
+        title: 'Difficulty',
+        description: 'Start a new game on Easy (1 suit), Normal (2 suits), or Hard (4 suits).',
+      },
+      {
+        image: themesImage,
+        alt: 'Themes screen',
+        title: 'Themes',
+        description: 'Use the coins you earn to collect and switch card fronts, backs, and boards.',
+      },
+      {
+        image: statisticsImage,
+        alt: 'Statistics by difficulty',
+        title: 'Statistics',
+        description: 'See your win rate, streaks, personal bests, and total play time for each difficulty.',
+      },
+    ],
+  }}
+  highlights={{
+    title: 'What you can do in Cat Cafe Spider',
+    lead: 'The rules you know, with a little cat cafe charm.',
+    items: [
+      { href: '/catcafespider/en/spider-solitaire/', text: 'Play classic 1-, 2-, and 4-suit Spider Solitaire' },
+      { href: '/catcafespider/en/hints-and-undo/', text: 'Use hints and undo for free, with no limits' },
+      { href: '/catcafespider/en/cafe-cats/', text: 'Play alongside a cat that watches your cards and cheers with you' },
+      { href: '/catcafespider/en/card-themes/', text: 'Collect card and board themes with the coins you earn' },
+      { href: '/catcafespider/en/game-statistics/', text: 'Track your win rate and personal bests for each difficulty' },
+    ],
+  }}
+  trust={{
+    title: 'A relaxed card game',
+    text: 'No login required, and you can play without an internet connection. Your game in progress is saved automatically, so you can pick up where you left off.',
+  }}
+  seo={{
+    title: 'What is Spider Solitaire?',
+    intro: 'Spider Solitaire is a single-player card game played with two decks (104 cards) in ten columns. The goal is to build eight runs of the same suit, from King down to Ace.',
+    list: [
+      'Any single card can move onto a card one rank higher, whatever the suit',
+      'To move several cards at once, they must form a run of the same suit',
+      'When you run out of moves, deal one new card onto every column',
+      'More suits (1, 2, or 4) make the game harder',
+    ],
+    outro: 'Cat Cafe Spider keeps these classic rules and adds free hints, free undo, and a cat mascot so the game feels more relaxing.',
+  }}
+  support={{
+    title: 'Support',
+    privacyTitle: 'Privacy Policy',
+    privacyLabel: 'View Privacy Policy',
+    privacyHref: '/catcafespider/en/privacy/',
+  }}
+/>

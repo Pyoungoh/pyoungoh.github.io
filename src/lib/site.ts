@@ -6,6 +6,7 @@ export const headerLinks = [
   { href: '/', label: 'Home' },
   { href: '/pacelab/', label: 'Pace Lab' },
   { href: '/dosebutler/', label: 'DoseButler' },
+  { href: '/catcafespider/', label: 'Cat Cafe Spider' },
 ];
 
 export const paceLabStoreLinks = {
@@ -199,6 +200,91 @@ export function getDoseButlerRelatedTools(lang: keyof typeof doseButlerRelatedTo
   const tools = doseButlerRelatedTools[lang].tools.filter((tool) => !tool.href.endsWith(`/${currentSlug}/`));
   return {
     title: doseButlerRelatedTools[lang].title,
+    tools,
+  };
+}
+
+// Cat Cafe Spider (고양이카페 - 스파이더)
+// 스토어 링크는 출시 후 채운다. 비어 있으면 다운로드 CTA에 배지 없이 안내 문구만 표시된다.
+export const catCafeSpiderStoreLinks = {
+  ko: [],
+  en: [],
+  ja: [],
+} as const satisfies Record<'ko' | 'en' | 'ja', ReadonlyArray<{ href: string; label: string }>>;
+
+export const catCafeSpiderDownloadCta = {
+  ko: {
+    landing: {
+      title: '앱 다운로드',
+      description: '고양이카페 - 스파이더는 iOS와 Android 앱으로 곧 출시됩니다.',
+      links: catCafeSpiderStoreLinks.ko,
+    },
+    detail: {
+      title: '앱 다운로드',
+      description: '고양이카페 - 스파이더는 곧 출시됩니다. 무료 힌트와 되돌리기, 고양이 친구들과 함께 스파이더 솔리테어를 즐겨 보세요.',
+      links: catCafeSpiderStoreLinks.ko,
+    },
+  },
+  en: {
+    landing: {
+      title: 'Get the app',
+      description: 'Cat Cafe Spider is coming soon to iOS and Android.',
+      links: catCafeSpiderStoreLinks.en,
+    },
+    detail: {
+      title: 'Get the app',
+      description: 'Cat Cafe Spider is coming soon. Enjoy Spider Solitaire with free hints, free undo, and cafe cats by your side.',
+      links: catCafeSpiderStoreLinks.en,
+    },
+  },
+  ja: {
+    landing: {
+      title: 'アプリをダウンロード',
+      description: 'Cat Cafe SpiderはiOSとAndroidで近日公開予定です。',
+      links: catCafeSpiderStoreLinks.ja,
+    },
+    detail: {
+      title: 'アプリをダウンロード',
+      description: 'Cat Cafe Spiderは近日公開予定です。無料のヒントと元に戻す機能、猫たちと一緒にスパイダーソリティアを楽しめます。',
+      links: catCafeSpiderStoreLinks.ja,
+    },
+  },
+} as const;
+
+export const catCafeSpiderFeatures = {
+  ko: [
+    { href: '/catcafespider/spider-solitaire/', title: '스파이더 솔리테어', description: '104장·10열의 전통 규칙 그대로, 1슈트·2슈트·4슈트 난이도로 즐깁니다.' },
+    { href: '/catcafespider/hints-and-undo/', title: '무료 힌트와 되돌리기', description: '힌트와 되돌리기를 횟수 제한이나 광고 시청 없이 원하는 만큼 사용합니다.' },
+    { href: '/catcafespider/cafe-cats/', title: '카페 고양이', description: '카드를 든 치즈냥이가 카드를 따라 보고, 세트 완성과 클리어를 함께 축하합니다.' },
+    { href: '/catcafespider/card-themes/', title: '카드 테마', description: '클리어 코인으로 카드 앞면, 카드 뒷면, 보드 배경을 모으고 바꿉니다.' },
+    { href: '/catcafespider/game-statistics/', title: '게임 통계', description: '난이도별 승률, 연승, 최고 점수, 최단 시간과 최소 이동 횟수를 확인합니다.' },
+  ],
+  en: [
+    { href: '/catcafespider/en/spider-solitaire/', title: 'Spider Solitaire', description: 'Classic 104-card, 10-column rules with 1-suit, 2-suit, and 4-suit difficulties.' },
+    { href: '/catcafespider/en/hints-and-undo/', title: 'Free hints and undo', description: 'Use hints and undo as often as you like, with no limits and no ads to watch.' },
+    { href: '/catcafespider/en/cafe-cats/', title: 'Cafe cats', description: 'A ginger cat holding cards follows your moves and celebrates each set and every win.' },
+    { href: '/catcafespider/en/card-themes/', title: 'Card themes', description: 'Earn coins by clearing games and collect card fronts, card backs, and boards.' },
+    { href: '/catcafespider/en/game-statistics/', title: 'Game statistics', description: 'Track win rate, streaks, best score, fastest time, and fewest moves for each difficulty.' },
+  ],
+  ja: [
+    { href: '/catcafespider/ja/spider-solitaire/', title: 'スパイダーソリティア', description: '104枚・10列の伝統ルールそのままに、1種・2種・4種の難易度で遊べます。' },
+    { href: '/catcafespider/ja/hints-and-undo/', title: '無料のヒントと元に戻す', description: 'ヒントと元に戻すは、回数制限も広告視聴もなく何度でも使えます。' },
+    { href: '/catcafespider/ja/cafe-cats/', title: 'カフェの猫たち', description: 'カードを持った茶トラ猫がカードを目で追い、セット完成やクリアを一緒に喜びます。' },
+    { href: '/catcafespider/ja/card-themes/', title: 'カードテーマ', description: 'クリアで集めたコインで、カードの表面・裏面・ボードを集めて着せ替えできます。' },
+    { href: '/catcafespider/ja/game-statistics/', title: 'ゲーム統計', description: '難易度ごとに勝率、連勝、最高スコア、最短時間、最少手数を確認できます。' },
+  ],
+} as const;
+
+export const catCafeSpiderRelatedTools = {
+  ko: { title: '관련 기능', tools: catCafeSpiderFeatures.ko },
+  en: { title: 'Related features', tools: catCafeSpiderFeatures.en },
+  ja: { title: '関連機能', tools: catCafeSpiderFeatures.ja },
+} as const;
+
+export function getCatCafeSpiderRelatedTools(lang: keyof typeof catCafeSpiderRelatedTools, currentSlug: string) {
+  const tools = catCafeSpiderRelatedTools[lang].tools.filter((tool) => !tool.href.endsWith(`/${currentSlug}/`));
+  return {
+    title: catCafeSpiderRelatedTools[lang].title,
     tools,
   };
 }

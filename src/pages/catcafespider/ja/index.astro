@@ -1,0 +1,80 @@
+---
+import CatCafeSpiderLanding from '../../../components/CatCafeSpiderLanding.astro';
+import gameImage from '../../../assets/catcafespider/ja/01-game.png';
+import newGameImage from '../../../assets/catcafespider/ja/02-new-game.png';
+import themesImage from '../../../assets/catcafespider/ja/03-themes.png';
+import statisticsImage from '../../../assets/catcafespider/ja/04-statistics.png';
+---
+
+<CatCafeSpiderLanding
+  lang="ja"
+  path="/catcafespider/ja/"
+  seoTitle="Cat Cafe Spider | 猫カフェのスパイダーソリティア"
+  seoDescription="Cat Cafe Spiderは、伝統ルールそのままのスパイダーソリティアです。1種・2種・4種の難易度、無制限で無料のヒントと元に戻す、猫のマスコットとカードテーマを楽しめます。"
+  hero={{
+    title: 'Cat Cafe Spider',
+    lead: '猫カフェのスパイダーソリティア',
+    paragraphs: [
+      'くつろげる猫カフェで、伝統ルールそのままのスパイダーソリティアを楽しめます。カードを持った茶トラ猫が、一手一手を一緒に見守ります。',
+      'ヒントと元に戻すは無制限で無料。広告は画面下のバナー1つだけで、ゲーム開始前の全画面広告はありません。',
+      '1種から4種まで、解けることを確認済みの配置で始まります。',
+    ],
+    image: gameImage,
+    imageAlt: '10列のカードとカードを持った茶トラ猫が表示されたCat Cafe Spiderのゲーム画面',
+  }}
+  gallery={{
+    title: 'アプリ画面',
+    items: [
+      {
+        image: newGameImage,
+        alt: '新しいゲームの難易度選択',
+        title: '難易度選択',
+        description: '初級（1種）、中級（2種）、上級（4種）から選んで新しいゲームを始められます。',
+      },
+      {
+        image: themesImage,
+        alt: 'テーマ画面',
+        title: 'テーマ',
+        description: 'クリアで集めたコインで、カードの表面・裏面・ボードを集めて着せ替えできます。',
+      },
+      {
+        image: statisticsImage,
+        alt: '難易度別の統計画面',
+        title: '統計',
+        description: '難易度ごとの勝率、連勝、自己ベスト、累計プレイ時間を確認できます。',
+      },
+    ],
+  }}
+  highlights={{
+    title: 'Cat Cafe Spiderでできること',
+    lead: 'おなじみのルールに、猫カフェの楽しさをプラスしました。',
+    items: [
+      { href: '/catcafespider/ja/spider-solitaire/', text: '伝統ルールそのままの1種・2種・4種スパイダーソリティア' },
+      { href: '/catcafespider/ja/hints-and-undo/', text: 'ヒントと元に戻すを無料で何度でも' },
+      { href: '/catcafespider/ja/cafe-cats/', text: 'カードを目で追い、一緒に喜んでくれる猫と遊ぶ' },
+      { href: '/catcafespider/ja/card-themes/', text: 'クリアコインでカードとボードのテーマを集める' },
+      { href: '/catcafespider/ja/game-statistics/', text: '難易度ごとの勝率と自己ベストを確認する' },
+    ],
+  }}
+  trust={{
+    title: '気軽に遊べるカードゲーム',
+    text: 'ログイン不要ですぐに始められ、インターネットに接続していなくても遊べます。プレイ中のゲームは自動で保存され、次回続きから遊べます。',
+  }}
+  seo={{
+    title: 'スパイダーソリティアとは？',
+    intro: 'スパイダーソリティアは、トランプ2組（104枚）を10列に並べ、同じマークのKからAまでの13枚を降順につなげて、合計8セットを完成させるひとり用のカードゲームです。',
+    list: [
+      '1枚だけなら、マークに関係なく1つ大きい数字のカードの上に移動できます',
+      '複数枚をまとめて移動するには、同じマークでつながっている必要があります',
+      '動かせるカードがなくなったら、残りの山札から各列に1枚ずつ配ります',
+      'マークの数（1種・2種・4種）が多いほど難しくなります',
+    ],
+    outro: 'Cat Cafe Spiderは、この伝統ルールをそのまま守りながら、無料のヒントと元に戻す、猫のマスコットで、よりリラックスして遊べるようにしました。',
+  }}
+  support={{
+    title: 'サポート',
+    privacyTitle: 'プライバシーポリシー',
+    privacyLabel: 'プライバシーポリシーを見る',
+    privacyHref: '/catcafespider/ja/privacy/',
+  }}
+/>

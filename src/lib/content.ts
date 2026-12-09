@@ -1,6 +1,6 @@
 import type { CollectionEntry } from 'astro:content';
 
-import { paceLabFeatures, doseButlerFeatures } from './site';
+import { paceLabFeatures, doseButlerFeatures, catCafeSpiderFeatures } from './site';
 
 type SitePageEntry = CollectionEntry<'sitePages'>;
 
@@ -14,6 +14,7 @@ export function routeFromEntryId(id: string) {
   normalized = normalized.replace(/^pacelab\/ko(?=\/|$)/, 'pacelab');
   normalized = normalized.replace(/^justweight\/ko(?=\/|$)/, 'justweight');
   normalized = normalized.replace(/^dosebutler\/ko(?=\/|$)/, 'dosebutler');
+  normalized = normalized.replace(/^catcafespider\/ko(?=\/|$)/, 'catcafespider');
 
   if (normalized === 'index') {
     return '/';
@@ -49,6 +50,8 @@ export function inferLangFromRoute(pathname: string) {
   if (pathname.startsWith('/pacelab/en/') || pathname === '/pacelab/en/') return 'en';
   if (pathname.startsWith('/dosebutler/ja/') || pathname === '/dosebutler/ja/') return 'ja';
   if (pathname.startsWith('/dosebutler/en/') || pathname === '/dosebutler/en/') return 'en';
+  if (pathname.startsWith('/catcafespider/ja/') || pathname === '/catcafespider/ja/') return 'ja';
+  if (pathname.startsWith('/catcafespider/en/') || pathname === '/catcafespider/en/') return 'en';
   if (pathname.startsWith('/justweight/ja/') || pathname === '/justweight/ja/') return 'ja';
   if (pathname.startsWith('/justweight/en/') || pathname === '/justweight/en/') return 'en';
   return 'ko';
@@ -93,6 +96,10 @@ export function isSpecialRoute(pathname: string) {
     .flat()
     .map((feature) => routeKey(feature.href));
 
+  const catCafeSpiderDetailRoutes = Object.values(catCafeSpiderFeatures)
+    .flat()
+    .map((feature) => routeKey(feature.href));
+
   return new Set([
     '/',
     '/pacelab',
@@ -103,6 +110,10 @@ export function isSpecialRoute(pathname: string) {
     '/dosebutler/en',
     '/dosebutler/ja',
     ...doseButlerDetailRoutes,
+    '/catcafespider',
+    '/catcafespider/en',
+    '/catcafespider/ja',
+    ...catCafeSpiderDetailRoutes,
   ]).has(key);
 }
 

@@ -1,0 +1,37 @@
+---
+import FeatureDetailPage from '../../../components/FeatureDetailPage.astro';
+import CatCafeSpiderDownloadCTA from '../../../components/CatCafeSpiderDownloadCTA.astro';
+import RelatedTools from '../../../components/RelatedTools.astro';
+import { loadCatCafeSpiderFeaturePage, catCafeSpiderFeatureSlugs } from '../../../lib/catcafespider-content';
+import { getCatCafeSpiderRelatedTools } from '../../../lib/site';
+
+export async function getStaticPaths() {
+  return catCafeSpiderFeatureSlugs.map((feature) => ({
+    params: { feature },
+  }));
+}
+
+const { feature } = Astro.params;
+const page = await loadCatCafeSpiderFeaturePage('ko', feature!);
+---
+
+<FeatureDetailPage
+  title={page.title}
+  description={page.description}
+  lang="ko"
+  currentPath={`/catcafespider/${feature}/`}
+  backHref={page.backHref}
+  backLabel={page.backLabel}
+>
+  <div set:html={page.introHtml} />
+
+  {page.sections.map((section) => (
+    <>
+      <h2>{section.heading}</h2>
+      <div set:html={section.html} />
+    </>
+  ))}
+
+  <CatCafeSpiderDownloadCTA lang="ko" variant="detail" />
+  <RelatedTools {...getCatCafeSpiderRelatedTools('ko', feature!)} />
+</FeatureDetailPage>
