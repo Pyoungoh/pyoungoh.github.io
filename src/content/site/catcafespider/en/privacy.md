@@ -5,13 +5,13 @@ permalink: /catcafespider/en/privacy/
 
 # Cat Cafe Spider Privacy Policy
 
-Last updated: December 9, 2026
+Last updated: December 11, 2026
 
 Cat Cafe Spider is a Spider Solitaire card game application. The app does not provide account registration or login functionality.
 
 ## 1. Information We Collect and Process
 
-You can use the app without providing your name, email address, or phone number. Section 3 describes information processed by the advertising SDK.
+You can use the app without providing your name, email address, or phone number. Section 3 describes information processed by third-party services for ads, usage statistics, and error reporting.
 To provide the game's features, the following information is stored locally on your device:
 
 - Your game in progress and its undo history
@@ -29,15 +29,40 @@ Cat Cafe Spider uses the information stored on your device only for the followin
 - Providing game statistics, coins, and themes
 - Maintaining app settings and your preferences
 
-Cat Cafe Spider does not use the game records stored on your device for advertising or marketing purposes.
+Information sent to the third-party services in Section 3 is used only for the following purposes:
 
-## 3. Advertising and Third-Party Services
+- Understanding how the app is used and improving it (statistics on chosen difficulties, themes, music, settings, and similar)
+- Finding and fixing the causes of errors and crashes
+- Adjusting app settings, such as how often ads appear, without an app update
 
-- **Google AdMob** delivers the bottom banner ad and measures its performance. It may process device identifiers, approximate location derived from IP addresses, ad impressions and interactions, app usage, and diagnostic data. The app does not request device location permission or provide GPS coordinates to advertisers.
+Cat Cafe Spider does not use your game records or usage statistics for advertising or marketing purposes.
+
+## 3. Advertising, Analytics, and Third-Party Services
+
+- **Google AdMob** delivers the bottom banner ad and interstitial ads and measures their performance. It may process device identifiers, approximate location derived from IP addresses, ad impressions and interactions, app usage, and diagnostic data. The app does not request device location permission or provide GPS coordinates to advertisers.
+- **Google Firebase Analytics** provides app usage statistics. It receives an app instance identifier, device model, operating system and language, app version, approximate country and region derived from IP addresses, and app launches and usage time, together with the following in-game activity:
+  - The difficulty and kind of start chosen when a game begins
+  - Themes purchased or selected, and the coins spent
+  - Changes to the background music and app settings
+- **Google Firebase Remote Config** delivers app setting values without an app update. It processes a Firebase installation identifier and app information.
+- **Sentry** receives error and crash reports. These include the error and where it occurred, device model and operating system, app version, the app's run log, and the deal ID of the game in which the error occurred. Your IP address may be processed when a report is sent.
 - Depending on your region, Google's advertising consent message may be shown, and ads are served according to your choice.
 - On iOS, the app asks for App Tracking Transparency (ATT) permission for personalized ads. You can play the game normally without allowing tracking, and you can change your choice at any time in your device's tracking settings.
 
-For details on how these services process data, see the [Google Privacy Policy](https://policies.google.com/privacy).
+Your name, email address, phone number, and full saved game records are not sent to these services.
+
+### International Transfer of Information
+
+Information sent to these services may be processed outside your country as follows:
+
+| Recipient | Country | Information | Purpose |
+| --- | --- | --- | --- |
+| Google LLC (AdMob, Firebase) | United States and other countries where Google's servers are located | Ad, usage statistics, and setting information described in Section 3 | Serving ads, usage statistics, delivering app settings |
+| Functional Software, Inc. (Sentry) | United States | Error report information described in Section 3 | Analyzing errors and crashes |
+
+Information is sent over the network while you use the app and is kept for the period described in Section 5.
+
+For details on how these services process data, see the [Google Privacy Policy](https://policies.google.com/privacy) and the [Sentry Privacy Policy](https://sentry.io/privacy/).
 
 ## 4. In-App Purchases
 
@@ -46,6 +71,8 @@ In-app purchases, such as removing ads, are processed through the App Store or G
 ## 5. Data Retention
 
 Cat Cafe Spider does not store your game records and settings on the developer's external servers. This information is stored only on your device and may be kept until you delete it or uninstall the app.
+
+Information sent to the third-party services in Section 3 is kept according to each service's retention policy and the retention period set by the developer, and is then deleted.
 
 ## 6. How to Delete Your Data
 
@@ -57,9 +84,11 @@ You can delete data stored locally in the app in the following ways:
 
 Clearing app data or uninstalling the app removes the locally stored game records, coins, themes, and settings. Items purchased from the store can be applied again with Restore purchases.
 
+After you uninstall the app, the app instance identifier used for usage statistics is no longer used. To request deletion of usage statistics or error reports that have already been sent, contact us at the email address in Section 10.
+
 ## 7. Sharing and Sale of Information
 
-Cat Cafe Spider does not transmit your game records and settings to the developer's external servers, and does not sell or share them with third parties. Section 3 describes the information processed by third-party SDKs for ads.
+Cat Cafe Spider does not transmit your game records and settings to the developer's external servers, and does not sell your information to third parties. Section 3 describes the information processed by third-party services for ads, usage statistics, and error reporting.
 
 ## 8. Children's Privacy
 
