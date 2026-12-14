@@ -5,7 +5,7 @@ permalink: /dosebutler/en/privacy/
 
 # DoseButler Privacy Policy
 
-Last updated: November 20, 2026
+Last updated: December 14, 2026
 
 DoseButler is an application that reminds you when to take your medication and lets you record whether you took it. The app does not provide account registration or login functionality.
 
@@ -20,7 +20,7 @@ However, to provide its features, information that you enter yourself is stored 
 - Dose records such as taken and skipped
 - App preferences such as theme and time format
 
-This information is stored only on your device and is not transmitted to the developer's external servers.
+This information is stored locally on your device and is not transmitted to the developer's external servers. On iOS, the app sets medication data and settings to be excluded from new device backups. Backups made with earlier versions may still contain data. On Android, data may be included in system backups depending on device settings.
 
 ## 2. How We Use Information
 
@@ -49,7 +49,9 @@ For details on how these services process data, see the [Google Privacy Policy](
 
 ## 5. Data Retention
 
-DoseButler does not store the medication information and settings you enter on the developer's external servers. This information is stored only on your device and may be kept until you delete it or uninstall the app.
+DoseButler does not store the medication information and settings you enter on the developer's external servers. This information is stored locally and may be kept until you delete it or uninstall the app. Existing system backups may retain data.
+
+On iOS, new backups cannot restore medication data or settings after app deletion or a device change. Earlier backups must be managed separately.
 
 ## 6. How to Delete Your Data
 
@@ -59,7 +61,7 @@ You can delete data stored locally in the app in the following ways:
 - Clear the app's storage or app data in your device settings
 - Uninstall the app
 
-Because DoseButler does not store medication information on an external server, clearing app data or uninstalling the app also removes the locally stored medication information.
+Because DoseButler does not store medication information on an external server, clearing app data or uninstalling the app removes medication information stored locally on the device. Data in existing device backups may need to be deleted separately.
 
 ## 7. Sharing and Sale of Information
 
