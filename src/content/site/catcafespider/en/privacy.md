@@ -5,7 +5,7 @@ permalink: /catcafespider/en/privacy/
 
 # Cat Cafe Spider Privacy Policy
 
-Last updated: December 11, 2026
+Last updated: December 15, 2026
 
 Cat Cafe Spider is a Spider Solitaire card game application. The app does not provide account registration or login functionality.
 
@@ -66,7 +66,7 @@ For details on how these services process data, see the [Google Privacy Policy](
 
 ## 4. In-App Purchases
 
-In-app purchases, such as removing ads, are processed through the App Store or Google Play. Payment information is handled by each store, and the developer does not receive or store your card or other payment details. The app may use purchase information provided by the store to verify and restore your purchases.
+Cat Cafe Spider does not offer in-app purchases and does not receive or store any payment information. Coins in the app are earned only by clearing games and cannot be bought with money.
 
 ## 5. Data Retention
 
@@ -82,7 +82,7 @@ You can delete data stored locally in the app in the following ways:
 - Clear the app's storage or app data in your device settings
 - Uninstall the app
 
-Clearing app data or uninstalling the app removes the locally stored game records, coins, themes, and settings. Items purchased from the store can be applied again with Restore purchases.
+Clearing app data or uninstalling the app removes the locally stored game records, coins, themes, and settings.
 
 After you uninstall the app, the app instance identifier used for usage statistics is no longer used. To request deletion of usage statistics or error reports that have already been sent, contact us at the email address in Section 10.
 

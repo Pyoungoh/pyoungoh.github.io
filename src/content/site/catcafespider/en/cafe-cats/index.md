@@ -13,6 +13,7 @@ The cat stays clear of your cards and reacts naturally to what happens in the ga
 - When you tap Hint, the cat looks at the suggested card
 - The cat cheers when you complete a run of one suit
 - When you win, a card cascade plays and the cat celebrates with you
+- Pick from 3 background music tracks
 - Turn cat sounds, sound effects, and music on or off separately in Settings
 
 ## When to enjoy it

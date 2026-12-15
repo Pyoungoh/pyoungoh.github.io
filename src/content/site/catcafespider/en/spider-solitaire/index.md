@@ -14,6 +14,7 @@ Two decks (104 cards) are laid out in ten columns. Build eight runs of the same 
 - Deal one card onto every column when no column is empty
 - Completed King-to-Ace runs of one suit are cleared automatically
 - Replay the same deal from the start
+- Extreme mode: play with no undo or hints for double the clear reward
 
 ## Scoring
 
