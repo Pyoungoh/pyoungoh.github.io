@@ -131,7 +131,7 @@ export const doseButlerDownloadCta = {
   ko: {
     landing: {
       title: '앱 다운로드',
-      description: '약당번은 iOS와 Android 앱으로 곧 출시됩니다.',
+      description: '약당번은 iOS 앱으로 곧 출시됩니다.',
       links: doseButlerStoreLinks.ko,
     },
     detail: {
@@ -143,7 +143,7 @@ export const doseButlerDownloadCta = {
   en: {
     landing: {
       title: 'Get the app',
-      description: 'DoseButler is coming soon to iOS and Android.',
+      description: 'DoseButler is coming soon to iOS.',
       links: doseButlerStoreLinks.en,
     },
     detail: {
@@ -155,7 +155,7 @@ export const doseButlerDownloadCta = {
   ja: {
     landing: {
       title: 'アプリをダウンロード',
-      description: 'おくすり番はiOSとAndroidで近日公開予定です。',
+      description: 'おくすり番はiOSで近日公開予定です。',
       links: doseButlerStoreLinks.ja,
     },
     detail: {

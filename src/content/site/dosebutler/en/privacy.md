@@ -12,7 +12,7 @@ DoseButler is an application that reminds you when to take your medication and l
 ## 1. Information We Collect and Process
 
 You can use the app without providing your name, email address, or phone number. Section 4 describes information processed by advertising and diagnostics SDKs.
-DoseButler also does not access or collect health data on your device (for example, Health Connect, Google Fit, or the Apple Health app).
+DoseButler also does not access or collect health data on your device (for example, the Apple Health app).
 However, to provide its features, information that you enter yourself is stored locally on your device. This includes, for example:
 
 - Medication names, notes, doses, shapes, and colors
@@ -20,7 +20,7 @@ However, to provide its features, information that you enter yourself is stored 
 - Dose records such as taken and skipped
 - App preferences such as theme and time format
 
-This information is stored locally on your device and is not transmitted to the developer's external servers. On iOS, the app sets medication data and settings to be excluded from new device backups. Backups made with earlier versions may still contain data. On Android, data may be included in system backups depending on device settings.
+This information is stored locally on your device and is not transmitted to the developer's external servers. On iOS, the app sets medication data and settings to be excluded from new device backups. Backups made with earlier versions may still contain data.
 
 ## 2. How We Use Information
 
@@ -35,8 +35,6 @@ DoseButler does not use the medication information you enter for advertising or 
 ## 3. Notification Permission
 
 DoseButler asks for notification permission to send medication reminders. Reminders are local notifications scheduled on your device, and medication information is not sent to an external server. You can use the app without allowing notifications, but you will not receive medication reminders.
-
-On Android, the app may use the exact alarm permission to deliver reminders at the scheduled time, and a permission to restore reminders after the device restarts.
 
 ## 4. Advertising and Third-Party Services
 
