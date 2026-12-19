@@ -120,11 +120,11 @@ export function getPaceLabRelatedTools(lang: keyof typeof paceLabRelatedTools, c
 }
 
 // DoseButler (약당번)
-// 스토어 링크는 출시 후 채운다. 비어 있으면 다운로드 CTA에 배지 없이 안내 문구만 표시된다.
+// iOS App Store 출시 완료. Android(Google Play)는 출시 후 링크를 추가한다.
 export const doseButlerStoreLinks = {
-  ko: [],
-  en: [],
-  ja: [],
+  ko: [{ href: 'https://apps.apple.com/kr/app/%EA%B3%A0%EC%96%91%EC%9D%B4%EC%B9%B4%ED%8E%98-%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94/id6844893310', label: 'App Store' }],
+  en: [{ href: 'https://apps.apple.com/us/app/cat-cafe-spider/id6844893310', label: 'App Store' }],
+  ja: [{ href: 'https://apps.apple.com/jp/app/%E7%8C%AB%E3%82%AB%E3%83%95%E3%82%A7-%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC/id6844893310', label: 'App Store' }],
 } as const satisfies Record<'ko' | 'en' | 'ja', ReadonlyArray<{ href: string; label: string }>>;
 
 export const doseButlerDownloadCta = {
@@ -205,47 +205,47 @@ export function getDoseButlerRelatedTools(lang: keyof typeof doseButlerRelatedTo
 }
 
 // Cat Cafe Spider (고양이카페 - 스파이더)
-// 스토어 링크는 출시 후 채운다. 비어 있으면 다운로드 CTA에 배지 없이 안내 문구만 표시된다.
+// iOS App Store 출시 완료. Android(Google Play)는 출시 후 링크를 추가한다.
 export const catCafeSpiderStoreLinks = {
-  ko: [],
-  en: [],
-  ja: [],
+  ko: [{ href: 'https://apps.apple.com/kr/app/%EA%B3%A0%EC%96%91%EC%9D%B4%EC%B9%B4%ED%8E%98-%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94/id6844893310', label: 'App Store' }],
+  en: [{ href: 'https://apps.apple.com/us/app/cat-cafe-spider/id6844893310', label: 'App Store' }],
+  ja: [{ href: 'https://apps.apple.com/jp/app/%E7%8C%AB%E3%82%AB%E3%83%95%E3%82%A7-%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC/id6844893310', label: 'App Store' }],
 } as const satisfies Record<'ko' | 'en' | 'ja', ReadonlyArray<{ href: string; label: string }>>;
 
 export const catCafeSpiderDownloadCta = {
   ko: {
     landing: {
       title: '앱 다운로드',
-      description: '고양이카페 - 스파이더는 iOS와 Android 앱으로 곧 출시됩니다.',
+      description: '고양이카페 - 스파이더는 iOS에서 만나볼 수 있습니다. Android는 준비 중입니다.',
       links: catCafeSpiderStoreLinks.ko,
     },
     detail: {
       title: '앱 다운로드',
-      description: '고양이카페 - 스파이더는 곧 출시됩니다. 무료 힌트와 되돌리기, 고양이 친구들과 함께 스파이더 솔리테어를 즐겨 보세요.',
+      description: '고양이카페 - 스파이더는 iOS에서 만나볼 수 있습니다. 무료 힌트와 되돌리기, 고양이 친구들과 함께 스파이더 솔리테어를 즐겨 보세요.',
       links: catCafeSpiderStoreLinks.ko,
     },
   },
   en: {
     landing: {
       title: 'Get the app',
-      description: 'Cat Cafe Spider is coming soon to iOS and Android.',
+      description: 'Cat Cafe Spider is available on iOS. Android is coming soon.',
       links: catCafeSpiderStoreLinks.en,
     },
     detail: {
       title: 'Get the app',
-      description: 'Cat Cafe Spider is coming soon. Enjoy Spider Solitaire with free hints, free undo, and cafe cats by your side.',
+      description: 'Cat Cafe Spider is available on iOS. Enjoy Spider Solitaire with free hints, free undo, and cafe cats by your side.',
       links: catCafeSpiderStoreLinks.en,
     },
   },
   ja: {
     landing: {
       title: 'アプリをダウンロード',
-      description: 'Cat Cafe SpiderはiOSとAndroidで近日公開予定です。',
+      description: 'Cat Cafe SpiderはiOSで配信中です。Android版は準備中です。',
       links: catCafeSpiderStoreLinks.ja,
     },
     detail: {
       title: 'アプリをダウンロード',
-      description: 'Cat Cafe Spiderは近日公開予定です。無料のヒントと元に戻す機能、猫たちと一緒にスパイダーソリティアを楽しめます。',
+      description: 'Cat Cafe SpiderはiOSで配信中です。無料のヒントと元に戻す機能、猫たちと一緒にスパイダーソリティアを楽しめます。',
       links: catCafeSpiderStoreLinks.ja,
     },
   },

@@ -28,7 +28,9 @@ Hints point out moves that make a difference right now. Following hints does not
 
 ## Get the app
 
-Cat Cafe Spider is coming soon.
+Cat Cafe Spider is available on iOS. Android is coming soon.
+
+- [App Store](https://apps.apple.com/us/app/cat-cafe-spider/id6844893310)
 
 ## Related features
 

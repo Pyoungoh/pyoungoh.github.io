@@ -34,7 +34,9 @@ In a 1-suit game every card is a spade, so long runs are easy to build. Once you
 
 ## Get the app
 
-Cat Cafe Spider is coming soon.
+Cat Cafe Spider is available on iOS. Android is coming soon.
+
+- [App Store](https://apps.apple.com/us/app/cat-cafe-spider/id6844893310)
 
 ## Related features
 

@@ -28,7 +28,9 @@
 
 ## アプリをダウンロード
 
-Cat Cafe Spiderは近日公開予定です。
+Cat Cafe SpiderはiOSで配信中です。Android版は準備中です。
+
+- [App Store](https://apps.apple.com/jp/app/%E7%8C%AB%E3%82%AB%E3%83%95%E3%82%A7-%E3%82%B9%E3%83%91%E3%82%A4%E3%83%80%E3%83%BC/id6844893310)
 
 ## 関連機能
 
