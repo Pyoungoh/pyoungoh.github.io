@@ -10,7 +10,8 @@ Schedule medication taken several times a day, on certain weekdays, or every few
 
 - Choose how often: daily, selected weekdays, or every N days
 - Add multiple dose times per day
-- Use presets for after waking, morning, noon, evening, and bedtime
+- Use presets for after waking, after breakfast, after lunch, after dinner, and before bed
+- Change each preset's default time in Settings
 - Set a custom time
 - Duplicate dose times are blocked
 - Changing a dose time updates upcoming doses and keeps past records

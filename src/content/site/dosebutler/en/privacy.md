@@ -5,7 +5,7 @@ permalink: /dosebutler/en/privacy/
 
 # DoseButler Privacy Policy
 
-Last updated: December 14, 2026
+Last updated: December 21, 2026
 
 DoseButler is an application that reminds you when to take your medication and lets you record whether you took it. The app does not provide account registration or login functionality.
 
@@ -15,7 +15,7 @@ You can use the app without providing your name, email address, or phone number.
 DoseButler also does not access or collect health data on your device (for example, the Apple Health app).
 However, to provide its features, information that you enter yourself is stored locally on your device. This includes, for example:
 
-- Medication names, notes, doses, shapes, and colors
+- Medication names, notes, doses, stock amounts, shapes, and colors
 - Dose schedules and dose times
 - Dose records such as taken and skipped
 - App preferences such as theme and time format
