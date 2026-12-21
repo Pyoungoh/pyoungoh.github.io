@@ -9,11 +9,11 @@ See at a glance how consistently you take your medication.
 ## What you can do
 
 - Check adherence for the last 30 days or this week
-- See counts for due, taken, skipped, and missed doses
+- See counts for due, taken, skipped, and not-logged doses
 - Select a medication to see its own history and adherence
 - Browse daily dose status and completion on a calendar
 - Select a date to see its detailed records
-- Past due doses without a record are counted as missed
+- Past due doses without a record are counted as "Not logged"
 
 ## When to use it
 
@@ -25,7 +25,7 @@ Good for situations like these:
 
 ## Example
 
-Adherence is calculated as taken ÷ (taken + skipped + missed). Doses that have not come up yet are not counted.
+Adherence is calculated as taken ÷ (taken + skipped + not logged). Doses that have not come up yet are not counted.
 
 ## Get the app
 
