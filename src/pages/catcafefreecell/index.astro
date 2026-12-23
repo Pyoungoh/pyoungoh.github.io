@@ -1,0 +1,84 @@
+---
+import CatCafeFreeCellLanding from '../../components/CatCafeFreeCellLanding.astro';
+import gameImage from '../../assets/catcafefreecell/ko/01-game.png';
+import newGameImage from '../../assets/catcafefreecell/ko/02-new-game.png';
+import themesImage from '../../assets/catcafefreecell/ko/03-themes.png';
+import statisticsImage from '../../assets/catcafefreecell/ko/04-statistics.png';
+---
+
+<CatCafeFreeCellLanding
+  lang="ko"
+  path="/catcafefreecell/"
+  seoTitle="고양이카페 - 프리셀 | 고양이와 함께하는 프리셀 솔리테어"
+  seoDescription="고양이카페 - 프리셀은 전통 규칙 그대로의 프리셀 솔리테어 게임입니다. 세 가지 난이도와 게임 번호, 무료 힌트와 되돌리기, 고양이 마스코트와 카드 테마를 즐겨 보세요."
+  hero={{
+    title: '고양이카페 - 프리셀',
+    lead: '고양이와 함께하는 프리셀 솔리테어',
+    paragraphs: [
+      '아늑한 고양이카페에서 전통 규칙 그대로의 프리셀 솔리테어를 즐겨 보세요. 카드를 든 치즈냥이가 한 수 한 수를 함께 지켜봅니다.',
+      '힌트와 되돌리기는 무제한 무료입니다. 광고는 하단 배너와, 새 게임을 5판 시작할 때마다 한 번 나오는 전면 광고가 있습니다.',
+      '52장이 처음부터 모두 앞면이라, 운보다 차분한 한 수가 중요합니다.',
+    ],
+    image: gameImage,
+    imageAlt: '8열 카드와 카드를 든 치즈냥이가 보이는 고양이카페 - 프리셀 게임 화면',
+  }}
+  download={{
+    title: '출시 준비 중',
+    description: '고양이카페 - 프리셀은 곧 App Store에서 만날 수 있습니다.',
+  }}
+  gallery={{
+    title: '앱 화면',
+    items: [
+      {
+        image: newGameImage,
+        alt: '새 게임 난이도 선택',
+        title: '난이도 선택',
+        description: '쉬움, 보통, 어려움 중에서 골라 새 게임을 시작하세요. 힌트와 되돌리기 없이 도전하는 익스트림 모드도 있습니다.',
+      },
+      {
+        image: themesImage,
+        alt: '테마 화면',
+        title: '테마',
+        description: '클리어 코인으로 카드 앞면, 뒷면, 배경을 모으고 바꿔 보세요.',
+      },
+      {
+        image: statisticsImage,
+        alt: '난이도별 통계 화면',
+        title: '통계',
+        description: '난이도별 승률, 연승, 최고 기록과 누적 플레이 시간을 확인하세요.',
+      },
+    ],
+  }}
+  highlights={{
+    title: '고양이카페 - 프리셀로 할 수 있는 일',
+    lead: '익숙한 규칙에 고양이카페의 즐거움을 더했습니다.',
+    items: [
+      '쉬움·보통·어려움 세 가지 난이도로 프리셀을 플레이하세요',
+      '게임 번호를 넣어 같은 판을 다시 만나 보세요',
+      '힌트와 되돌리기를 제한 없이 무료로 사용하세요',
+      '카드를 따라 보고 함께 기뻐하는 고양이와 플레이하세요',
+      '클리어 코인으로 카드와 배경 테마를 모으세요',
+    ],
+  }}
+  trust={{
+    title: '편하게 즐기는 카드 게임',
+    text: '로그인 없이 바로 시작하고, 인터넷 연결 없이도 플레이할 수 있습니다. 진행 중인 게임은 자동으로 저장되어 다음에 이어서 할 수 있습니다.',
+  }}
+  seo={{
+    title: '프리셀이란?',
+    intro: '프리셀은 카드 한 벌(52장)을 8열에 모두 앞면으로 놓고, 무늬별로 A부터 K까지 차례로 모아 완성하는 1인용 카드 게임입니다.',
+    list: [
+      '카드는 색이 다르고 1 높은 카드 위에 옮길 수 있습니다',
+      '네 개의 프리셀에 카드를 한 장씩 잠시 놓아둘 수 있습니다',
+      '빈 열에는 어떤 카드든 놓을 수 있습니다',
+      '비어 있는 프리셀과 열이 많을수록 여러 장을 한 번에 옮길 수 있습니다',
+    ],
+    outro: '고양이카페 - 프리셀은 이 전통 규칙을 그대로 지키면서, 무료 힌트와 되돌리기, 고양이 마스코트로 더 편안하게 즐길 수 있도록 만들었습니다.',
+  }}
+  support={{
+    title: '지원',
+    privacyTitle: '개인정보 처리방침',
+    privacyLabel: '개인정보 처리방침 보기',
+    privacyHref: '/catcafefreecell/privacy/',
+  }}
+/>

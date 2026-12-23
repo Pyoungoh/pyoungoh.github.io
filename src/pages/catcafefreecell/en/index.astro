@@ -1,0 +1,84 @@
+---
+import CatCafeFreeCellLanding from '../../../components/CatCafeFreeCellLanding.astro';
+import gameImage from '../../../assets/catcafefreecell/en/01-game.png';
+import newGameImage from '../../../assets/catcafefreecell/en/02-new-game.png';
+import themesImage from '../../../assets/catcafefreecell/en/03-themes.png';
+import statisticsImage from '../../../assets/catcafefreecell/en/04-statistics.png';
+---
+
+<CatCafeFreeCellLanding
+  lang="en"
+  path="/catcafefreecell/en/"
+  seoTitle="Cat Cafe FreeCell | FreeCell Solitaire with a Cat"
+  seoDescription="Cat Cafe FreeCell is FreeCell Solitaire with the classic rules. Play three difficulties and numbered deals with free hints and undo, a cat mascot, and collectible card themes."
+  hero={{
+    title: 'Cat Cafe FreeCell',
+    lead: 'FreeCell Solitaire with a cat',
+    paragraphs: [
+      'Play classic FreeCell Solitaire in a cozy cat cafe. A ginger cat holding cards watches every move with you.',
+      'Hints and undo are unlimited and free. Ads are a banner at the bottom and a full-screen ad shown once every 5 new games.',
+      'All 52 cards are dealt face up, so a calm plan matters more than luck.',
+    ],
+    image: gameImage,
+    imageAlt: 'Cat Cafe FreeCell game screen with eight card columns and a ginger cat holding cards',
+  }}
+  download={{
+    title: 'Coming soon',
+    description: 'Cat Cafe FreeCell is coming soon to the App Store.',
+  }}
+  gallery={{
+    title: 'App screenshots',
+    items: [
+      {
+        image: newGameImage,
+        alt: 'Choosing a difficulty for a new game',
+        title: 'Difficulty',
+        description: 'Start a new game on Easy, Normal, or Hard, or try Extreme mode without hints or undo.',
+      },
+      {
+        image: themesImage,
+        alt: 'Themes screen',
+        title: 'Themes',
+        description: 'Use the coins you earn to collect and switch card fronts, backs, and backgrounds.',
+      },
+      {
+        image: statisticsImage,
+        alt: 'Statistics by difficulty',
+        title: 'Statistics',
+        description: 'See your win rate, streaks, personal bests, and total play time for each difficulty.',
+      },
+    ],
+  }}
+  highlights={{
+    title: 'What you can do in Cat Cafe FreeCell',
+    lead: 'The rules you know, with a little cat cafe charm.',
+    items: [
+      'Play FreeCell on Easy, Normal, or Hard',
+      'Enter a game number to play the same deal again',
+      'Use hints and undo for free, with no limits',
+      'Play alongside a cat that watches your cards and cheers with you',
+      'Collect card and background themes with the coins you earn',
+    ],
+  }}
+  trust={{
+    title: 'A relaxed card game',
+    text: 'No login required, and you can play without an internet connection. Your game in progress is saved automatically, so you can pick up where you left off.',
+  }}
+  seo={{
+    title: 'What is FreeCell?',
+    intro: 'FreeCell is a single-player card game played with one deck (52 cards) dealt face up in eight columns. The goal is to build each suit up from Ace to King.',
+    list: [
+      'Move a card onto a card one rank higher of the opposite color',
+      'Park single cards in the four free cells',
+      'Any card can move to an empty column',
+      'The more free cells and columns are empty, the more cards you can move at once',
+    ],
+    outro: 'Cat Cafe FreeCell keeps these classic rules and adds free hints, free undo, and a cat mascot so the game feels more relaxing.',
+  }}
+  support={{
+    title: 'Support',
+    privacyTitle: 'Privacy Policy',
+    privacyLabel: 'View Privacy Policy',
+    privacyHref: '/catcafefreecell/en/privacy/',
+  }}
+/>

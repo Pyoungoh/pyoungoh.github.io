@@ -117,6 +117,9 @@ export function isSpecialRoute(pathname: string) {
     '/catcafespider/en',
     '/catcafespider/ja',
     ...catCafeSpiderDetailRoutes,
+    '/catcafefreecell',
+    '/catcafefreecell/en',
+    '/catcafefreecell/ja',
   ]).has(key);
 }
 
