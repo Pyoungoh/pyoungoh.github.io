@@ -15,6 +15,7 @@ export function routeFromEntryId(id: string) {
   normalized = normalized.replace(/^justweight\/ko(?=\/|$)/, 'justweight');
   normalized = normalized.replace(/^dosebutler\/ko(?=\/|$)/, 'dosebutler');
   normalized = normalized.replace(/^catcafespider\/ko(?=\/|$)/, 'catcafespider');
+  normalized = normalized.replace(/^catcafefreecell\/ko(?=\/|$)/, 'catcafefreecell');
 
   if (normalized === 'index') {
     return '/';
@@ -51,7 +52,9 @@ export function inferLangFromRoute(pathname: string) {
   if (pathname.startsWith('/dosebutler/ja/') || pathname === '/dosebutler/ja/') return 'ja';
   if (pathname.startsWith('/dosebutler/en/') || pathname === '/dosebutler/en/') return 'en';
   if (pathname.startsWith('/catcafespider/ja/') || pathname === '/catcafespider/ja/') return 'ja';
+  if (pathname.startsWith('/catcafefreecell/ja/') || pathname === '/catcafefreecell/ja/') return 'ja';
   if (pathname.startsWith('/catcafespider/en/') || pathname === '/catcafespider/en/') return 'en';
+  if (pathname.startsWith('/catcafefreecell/en/') || pathname === '/catcafefreecell/en/') return 'en';
   if (pathname.startsWith('/justweight/ja/') || pathname === '/justweight/ja/') return 'ja';
   if (pathname.startsWith('/justweight/en/') || pathname === '/justweight/en/') return 'en';
   return 'ko';
