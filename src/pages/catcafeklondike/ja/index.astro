@@ -1,0 +1,84 @@
+---
+import CatCafeKlondikeLanding from '../../../components/CatCafeKlondikeLanding.astro';
+import gameImage from '../../../assets/catcafeklondike/ja/01-game.png';
+import newGameImage from '../../../assets/catcafeklondike/ja/02-new-game.png';
+import themesImage from '../../../assets/catcafeklondike/ja/03-themes.png';
+import statisticsImage from '../../../assets/catcafeklondike/ja/04-statistics.png';
+---
+
+<CatCafeKlondikeLanding
+  lang="ja"
+  path="/catcafeklondike/ja/"
+  seoTitle="猫カフェ クロンダイク | 猫と過ごすクロンダイクソリティア"
+  seoDescription="猫カフェ クロンダイクは、伝統ルールのクロンダイクソリティアです。1枚めくりと3枚めくり、すべてクリアできる10万通りのゲーム番号、無料のヒントと元に戻す、猫のマスコットとカードテーマを楽しめます。"
+  hero={{
+    title: '猫カフェ クロンダイク',
+    lead: '猫と過ごすクロンダイクソリティア',
+    paragraphs: [
+      '夜のレトロな喫茶店で、おなじみのクロンダイクソリティアを楽しめます。バケットハットをかぶった茶トラ猫が、一手一手を一緒に見守ります。',
+      'ヒントと元に戻すは無制限で無料。広告は画面下のバナーと、新しいゲームを5回始めるごとに1回表示される全画面広告です。',
+      'どの配置も必ずクリアできます。行き詰まったら、元に戻して別の道を探してみましょう。',
+    ],
+    image: gameImage,
+    imageAlt: '7列のカードとバケットハットをかぶった茶トラ猫が表示された猫カフェ クロンダイクのゲーム画面',
+  }}
+  download={{
+    title: '公開準備中',
+    description: '猫カフェ クロンダイクは、App StoreとGoogle Playでの公開を準備しています。',
+  }}
+  gallery={{
+    title: 'アプリ画面',
+    items: [
+      {
+        image: newGameImage,
+        alt: '新しいゲームのめくる枚数の選択',
+        title: '1枚めくり・3枚めくり',
+        description: '気軽な1枚めくりと、手ごたえのある3枚めくりから選べます。ヒントと元に戻すを使わないエクストリームモードもあります。',
+      },
+      {
+        image: themesImage,
+        alt: 'テーマ画面',
+        title: 'テーマ',
+        description: 'クリアで集めたコインで、カードの表面・裏面・背景を集めて着せ替えできます。',
+      },
+      {
+        image: statisticsImage,
+        alt: 'めくる枚数別の統計画面',
+        title: '統計',
+        description: '1枚めくり・3枚めくりごとの勝率、連勝、自己ベスト、累計プレイ時間を確認できます。',
+      },
+    ],
+  }}
+  highlights={{
+    title: '猫カフェ クロンダイクでできること',
+    lead: 'おなじみのルールに、猫カフェの楽しさをプラスしました。',
+    items: [
+      '1枚めくりと3枚めくりでクロンダイクを遊ぶ',
+      'ゲーム番号を入力して同じ配置をもう一度遊ぶ',
+      'ヒントと元に戻すを無料で何度でも',
+      'カードを目で追い、一緒に喜んでくれる猫と遊ぶ',
+      'クリアコインでカードと背景のテーマを集める',
+    ],
+  }}
+  trust={{
+    title: '気軽に遊べるカードゲーム',
+    text: 'ログイン不要ですぐに始められ、インターネットに接続していなくても遊べます。プレイ中のゲームは自動で保存され、次回続きから遊べます。',
+  }}
+  seo={{
+    title: 'クロンダイクとは？',
+    intro: 'クロンダイクは、一般に「ソリティア」と呼ばれているひとり用のカードゲームです。トランプ1組（52枚）を使い、マークごとにAからKまで順に積み上げると完成です。',
+    list: [
+      '28枚を7列に1枚から7枚まで並べ、各列の一番手前だけを表向きにして始めます',
+      'カードは、色が違い1つ大きい数字のカードの上に移動できます',
+      '動かせるカードがなければ、山札から1枚または3枚ずつめくります',
+      '空いた列に置けるのは、KかKから始まる並びだけです',
+    ],
+    outro: '猫カフェ クロンダイクは、この伝統ルールを守りながら、無料のヒントと元に戻す、猫のマスコットで、よりリラックスして遊べるようにしました。',
+  }}
+  support={{
+    title: 'サポート',
+    privacyTitle: 'プライバシーポリシー',
+    privacyLabel: 'プライバシーポリシーを見る',
+    privacyHref: '/catcafeklondike/ja/privacy/',
+  }}
+/>

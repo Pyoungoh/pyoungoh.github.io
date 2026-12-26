@@ -1,0 +1,84 @@
+---
+import CatCafeKlondikeLanding from '../../../components/CatCafeKlondikeLanding.astro';
+import gameImage from '../../../assets/catcafeklondike/en/01-game.png';
+import newGameImage from '../../../assets/catcafeklondike/en/02-new-game.png';
+import themesImage from '../../../assets/catcafeklondike/en/03-themes.png';
+import statisticsImage from '../../../assets/catcafeklondike/en/04-statistics.png';
+---
+
+<CatCafeKlondikeLanding
+  lang="en"
+  path="/catcafeklondike/en/"
+  seoTitle="Cat Cafe Klondike | Klondike Solitaire with a Cat"
+  seoDescription="Cat Cafe Klondike is Klondike Solitaire with the classic rules. Play Draw 1 or Draw 3 across 100,000 winnable numbered deals, with free hints and undo, a cat mascot, and collectible card themes."
+  hero={{
+    title: 'Cat Cafe Klondike',
+    lead: 'Klondike Solitaire with a cat',
+    paragraphs: [
+      'Play the Klondike Solitaire you know in a retro cafe at night. A ginger cat in a bucket hat watches every move with you.',
+      'Hints and undo are unlimited and free. Ads are a banner at the bottom and a full-screen ad shown once every 5 new games.',
+      'Every deal can be won. If you get stuck, undo and look for another way.',
+    ],
+    image: gameImage,
+    imageAlt: 'Cat Cafe Klondike game screen with seven card columns and a ginger cat in a bucket hat',
+  }}
+  download={{
+    title: 'Coming soon',
+    description: 'Cat Cafe Klondike is being prepared for release on the App Store and Google Play.',
+  }}
+  gallery={{
+    title: 'App screenshots',
+    items: [
+      {
+        image: newGameImage,
+        alt: 'Choosing how many cards to draw for a new game',
+        title: 'Draw 1 or Draw 3',
+        description: 'Choose the relaxed Draw 1 or the trickier Draw 3, or try Extreme mode without hints or undo.',
+      },
+      {
+        image: themesImage,
+        alt: 'Themes screen',
+        title: 'Themes',
+        description: 'Use the coins you earn to collect and switch card fronts, backs, and backgrounds.',
+      },
+      {
+        image: statisticsImage,
+        alt: 'Statistics for each way of drawing',
+        title: 'Statistics',
+        description: 'See your win rate, streaks, personal bests, and total play time for Draw 1 and Draw 3.',
+      },
+    ],
+  }}
+  highlights={{
+    title: 'What you can do in Cat Cafe Klondike',
+    lead: 'The rules you know, with a little cat cafe charm.',
+    items: [
+      'Play Klondike with Draw 1 or Draw 3',
+      'Enter a game number to play the same deal again',
+      'Use hints and undo for free, with no limits',
+      'Play alongside a cat that watches your cards and cheers with you',
+      'Collect card and background themes with the coins you earn',
+    ],
+  }}
+  trust={{
+    title: 'A relaxed card game',
+    text: 'No login required, and you can play without an internet connection. Your game in progress is saved automatically, so you can pick up where you left off.',
+  }}
+  seo={{
+    title: 'What is Klondike?',
+    intro: 'Klondike is the single-player card game that many people simply call Solitaire. It is played with one deck (52 cards), and the goal is to build each suit up from Ace to King.',
+    list: [
+      '28 cards are dealt in seven columns of one to seven cards, with only the front card of each column face up',
+      'Move a card onto a card one rank higher of the opposite color',
+      'When nothing can move, draw 1 or 3 cards from the stock',
+      'Only a King, or a run that starts with a King, can go to an empty column',
+    ],
+    outro: 'Cat Cafe Klondike keeps these classic rules and adds free hints, free undo, and a cat mascot so the game feels more relaxing.',
+  }}
+  support={{
+    title: 'Support',
+    privacyTitle: 'Privacy Policy',
+    privacyLabel: 'View Privacy Policy',
+    privacyHref: '/catcafeklondike/en/privacy/',
+  }}
+/>
