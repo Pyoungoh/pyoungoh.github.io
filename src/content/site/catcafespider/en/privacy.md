@@ -5,9 +5,9 @@ permalink: /catcafespider/en/privacy/
 
 # Cat Cafe Spider Privacy Policy
 
-Last updated: December 15, 2026
+Last updated: December 27, 2026
 
-Cat Cafe Spider is a Spider Solitaire card game application. The app does not provide account registration or login functionality.
+Cat Cafe Spider (store name: Cat Cafe Spider Solitaire) is a Spider Solitaire card game application. The app does not provide account registration or login functionality.
 
 ## 1. Information We Collect and Process
 
@@ -18,8 +18,9 @@ To provide the game's features, the following information is stored locally on y
 - Game statistics such as results and play time for each difficulty
 - Your coins and purchased themes
 - App preferences such as sound effects, cat sounds, music, animations, and selected themes
+- The number of games played, used to space out interstitial ads
 
-This information is stored only on your device and is not transmitted to the developer's external servers.
+This information is stored only on your device and is not transmitted to the developer's external servers. If you use a device backup such as iCloud, it may be included in your device provider's backup.
 
 ## 2. How We Use Information
 
@@ -35,7 +36,7 @@ Information sent to the third-party services in Section 3 is used only for the f
 - Finding and fixing the causes of errors and crashes
 - Adjusting app settings, such as how often ads appear, without an app update
 
-Cat Cafe Spider does not use your game records or usage statistics for advertising or marketing purposes.
+Cat Cafe Spider does not use your game records or usage statistics for personalized advertising or marketing. The number of games played is used only to space out interstitial ads.
 
 ## 3. Advertising, Analytics, and Third-Party Services
 
@@ -46,7 +47,7 @@ Cat Cafe Spider does not use your game records or usage statistics for advertisi
   - Changes to the background music and app settings
 - **Google Firebase Remote Config** delivers app setting values without an app update. It processes a Firebase installation identifier and app information.
 - **Sentry** receives error and crash reports. These include the error and where it occurred, device model and operating system, app version, the app's run log, and the deal ID of the game in which the error occurred. Your IP address may be processed when a report is sent.
-- Depending on your region, Google's advertising consent message may be shown, and ads are served according to your choice.
+- Depending on your region, Google's advertising consent message may be shown, and ads are served according to your choice. You can make this choice again by uninstalling and reinstalling the app.
 - On iOS, the app asks for App Tracking Transparency (ATT) permission for personalized ads. You can play the game normally without allowing tracking, and you can change your choice at any time in your device's tracking settings.
 
 Your name, email address, phone number, and full saved game records are not sent to these services.
@@ -85,6 +86,10 @@ You can delete data stored locally in the app in the following ways:
 Clearing app data or uninstalling the app removes the locally stored game records, coins, themes, and settings.
 
 After you uninstall the app, the app instance identifier used for usage statistics is no longer used. To request deletion of usage statistics or error reports that have already been sent, contact us at the email address in Section 10.
+
+### Your Rights
+
+You can ask to access, correct, or delete your personal information, or to stop its processing, by writing to the email address in Section 10. Because the app does not ask for your name or an account, we may need more details to find your information, or may be unable to identify it.
 
 ## 7. Sharing and Sale of Information
 

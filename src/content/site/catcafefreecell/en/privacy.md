@@ -5,9 +5,9 @@ permalink: /catcafefreecell/en/privacy/
 
 # Cat Cafe FreeCell Privacy Policy
 
-Last updated: December 23, 2026
+Last updated: December 27, 2026
 
-Cat Cafe FreeCell is a FreeCell solitaire card game application. The app does not provide account registration or login functionality.
+Cat Cafe FreeCell (store name: Cat Cafe FreeCell Solitaire) is a FreeCell solitaire card game application. The app does not provide account registration or login functionality.
 
 ## 1. Information We Collect and Process
 

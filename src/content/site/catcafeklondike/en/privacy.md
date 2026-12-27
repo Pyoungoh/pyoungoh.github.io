@@ -5,7 +5,7 @@ permalink: /catcafeklondike/en/privacy/
 
 # Cat Cafe Klondike Privacy Policy
 
-Last updated: December 26, 2026
+Last updated: December 27, 2026
 
 Cat Cafe Klondike is a Klondike solitaire card game application. The app does not provide account registration or login functionality.
 
