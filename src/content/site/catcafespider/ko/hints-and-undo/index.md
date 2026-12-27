@@ -1,6 +1,6 @@
 # 무료 힌트와 되돌리기
 
-[고양이카페 - 스파이더 메인으로 돌아가기](/catcafespider/)
+[고양이카페 스파이더 메인으로 돌아가기](/catcafespider/)
 
 힌트와 되돌리기는 횟수 제한 없이 무료로 사용할 수 있습니다.
 
@@ -28,7 +28,7 @@
 
 ## 앱 다운로드
 
-고양이카페 - 스파이더는 iOS에서 만나볼 수 있습니다. Android는 준비 중입니다.
+고양이카페 스파이더는 iOS에서 만나볼 수 있습니다. Android는 준비 중입니다.
 
 - [App Store](https://apps.apple.com/kr/app/%EA%B3%A0%EC%96%91%EC%9D%B4%EC%B9%B4%ED%8E%98-%EC%8A%A4%ED%8C%8C%EC%9D%B4%EB%8D%94/id6844893310)
 
