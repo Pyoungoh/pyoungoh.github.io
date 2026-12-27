@@ -8,6 +8,7 @@ export const headerLinks = [
   { href: '/dosebutler/', label: 'DoseButler' },
   { href: '/catcafespider/', label: 'Cat Cafe Spider' },
   { href: '/catcafefreecell/', label: 'Cat Cafe FreeCell' },
+  { href: '/catcafeklondike/', label: 'Cat Cafe Klondike' },
 ];
 
 export const paceLabStoreLinks = {
